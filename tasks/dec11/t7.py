@@ -16,12 +16,12 @@ second = [
 first = [w for w in first if w not in stop]
 second = [w for w in second if w not in stop]
 
-wc1 = WordCloud(width=800, height=400, background_color="white").generate(
-    " ".join(first)
-)
-wc2 = WordCloud(width=800, height=400, background_color="white").generate(
-    " ".join(second)
-)
+wc1 = WordCloud(
+    width=800, height=400, background_color="white", random_state=1
+).generate(" ".join(first))
+wc2 = WordCloud(
+    width=800, height=400, background_color="white", random_state=1
+).generate(" ".join(second))
 
 plt.figure(figsize=(14, 4))
 
