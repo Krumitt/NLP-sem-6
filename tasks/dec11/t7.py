@@ -1,3 +1,4 @@
+import os
 import matplotlib.pyplot as plt
 from wordcloud import WordCloud
 from nltk.corpus import inaugural
@@ -34,4 +35,7 @@ plt.imshow(wc2)
 plt.title("Washington 1793")
 plt.axis("off")
 
+assets = os.path.join(os.path.dirname(__file__), "assets")
+os.makedirs(assets, exist_ok=True)
+plt.savefig(os.path.join(assets, "t7_wordcloud.png"), bbox_inches="tight")
 plt.show()

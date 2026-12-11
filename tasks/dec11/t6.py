@@ -1,3 +1,4 @@
+import os
 import nltk
 import matplotlib.pyplot as plt
 from nltk.corpus import inaugural
@@ -31,4 +32,7 @@ plt.ylabel("Frequency")
 plt.xticks(rotation=45)
 plt.yticks(range(0, 25, 3))
 plt.legend()
+assets = os.path.join(os.path.dirname(__file__), "assets")
+os.makedirs(assets, exist_ok=True)
+plt.savefig(os.path.join(assets, "t6_graph.png"), bbox_inches="tight")
 plt.show()
